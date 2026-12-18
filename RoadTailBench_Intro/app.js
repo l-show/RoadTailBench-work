@@ -143,6 +143,13 @@
     try { if(!navigator.clipboard)throw new Error('fallback');await navigator.clipboard.writeText(value);$('copy-status').textContent=t('已复制 / Copied','Copied'); }
     catch {const textarea=document.createElement('textarea');textarea.value=value;textarea.style.position='fixed';textarea.style.opacity='0';document.body.append(textarea);textarea.select();let copied=false;try{copied=document.execCommand('copy');}catch{}textarea.remove();$('copy-command').focus();$('copy-status').textContent=copied?t('已复制 / Copied','Copied'):t('请选中上方命令手动复制 / Select the commands above and copy manually.','Select the commands above and copy manually.');}
   });
+  $('project-credit').addEventListener('click',()=>$('credit-dialog').showModal());
+  $('close-credit').addEventListener('click',()=>$('credit-dialog').close());
+  $('credit-dialog').addEventListener('click',event=>{
+    if(event.target!==$('credit-dialog'))return;
+    const bounds=event.target.getBoundingClientRect();
+    if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)event.target.close();
+  });
   function renderLanguage() {
     document.documentElement.lang=language==='en'?'en':'zh-CN';
     document.title=t('RoadTailBench · 长尾道路风险评测 / Long-tail road-risk evaluation','RoadTailBench · Long-tail road-risk evaluation');

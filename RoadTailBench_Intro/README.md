@@ -2,9 +2,9 @@
 
 **[在线中文网站 / Chinese site](https://l-show.github.io/RoadTailBench-work/RoadTailBench_Intro/?lang=zh)** · **[English site / 英文网站](https://l-show.github.io/RoadTailBench-work/RoadTailBench_Intro/?lang=en)** · [项目仓库 / Repository](https://github.com/l-show/RoadTailBench-work)
 
-网站提供 108 个场景的筛选与参考轨迹、六模型介绍、冻结结果表和命令生成。它是静态介绍，不启动 CARLA，也不连接本地评测队列。当前仓库的核心 `RoadTailBench/` 与模型 zoo 仅提供目录占位；生成的评测命令需要完整核心、地图和模型环境才能执行。
+网站提供 108 个场景的筛选与参考轨迹、六模型介绍、冻结结果表和命令生成。它是静态介绍，不启动 CARLA，也不连接本地评测队列。仓库已包含评测核心；模型 zoo 仅提供目录与获取说明。运行评测需另行配置 CARLA、RTB 地图和模型环境。
 
-The static introduction provides a 108-scene atlas and reference routes, six model profiles, frozen result tables and a command builder. It does not launch CARLA or connect to a local evaluation queue. The current repository's `RoadTailBench/` core and model zoo contain placeholders; generated evaluation commands require the complete core, maps and model environments.
+The static introduction provides a 108-scene atlas and reference routes, six model profiles, frozen result tables and a command builder. It does not launch CARLA or connect to a local evaluation queue. The repository includes the evaluation core; the model zoo provides layout and acquisition guidance. Evaluation requires a separate CARLA installation, RTB maps and configured model environments.
 
 ## 语言 / Languages
 
@@ -38,9 +38,9 @@ The site is published from the root of the `gh-pages` branch in `l-show/RoadTail
 
 The atlas contains 100 base scenes and the eight ablation scenes listed above.
 
-`data.js` 为静态快照，包含相对来源路径与校验值；对应原始数据文件不全部随本次部分源码发布提供。SVG 来自参考 XY 几何，不是实测轨迹或地图图片。主表为 100 个基础场景 × 6 次 × 7 个评测器，共 4,200 条；完整 4,480 条记录与成对比较有重叠，专家参照单独展示。
+`data.js` 为静态快照，包含相对来源路径与校验值；原始批量实验归档不随源码分发。SVG 来自参考 XY 几何，不是实测轨迹或地图图片。主表为 100 个基础场景 × 6 次 × 7 个评测器，共 4,200 条；完整 4,480 条记录与成对比较有重叠，专家参照单独展示。
 
-`data.js` is a static snapshot with relative source paths and checksums; not all underlying source data are included in this partial release. SVGs represent reference XY geometry, not recorded trajectories or map images. The main table covers 4,200 records (100 base scenes × 6 repetitions × 7 evaluators). The complete 4,480-record set overlaps with paired comparisons; the expert reference is displayed separately.
+`data.js` is a static snapshot with relative source paths and checksums; raw batch archives are not distributed with the source. SVGs represent reference XY geometry, not recorded trajectories or map images. The main table covers 4,200 records (100 base scenes × 6 repetitions × 7 evaluators). The complete 4,480-record set overlaps with paired comparisons; the expert reference is displayed separately.
 
 ## 许可 / License
 
