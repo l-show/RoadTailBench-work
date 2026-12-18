@@ -1,0 +1,18 @@
+{
+  "name": "lmdrive",
+  "conda_env": "lmdrive_official",
+  "cuda_flavor": "cu117",
+  "official_repo": "${WORKSPACE}/RoadTailBench-zoo/models/opendilab-LMDrive/leaderboard",
+  "entry_file": "${WORKSPACE}/RoadTailBench-zoo/models/opendilab-LMDrive/leaderboard/team_code/lmdriver_agent.py",
+  "agent_config": "${WORKSPACE}/RoadTailBench-zoo/configs/lmdrive_roadtail_config.py",
+  "constructor": "config",
+  "env": {
+    "SDL_VIDEODRIVER": "dummy",
+    "BNB_CUDA_VERSION": "117"
+  },
+  "sensor_timeout_s": 2.0,
+  "warmup_ticks": 0,
+  "route_hop_resolution_m": 1.0,
+  "sensor_contract_profile": "lmdrive_official_wrapper_92e9604_v1",
+  "ego_blueprint": "vehicle.lincoln.mkz_2017"
+}

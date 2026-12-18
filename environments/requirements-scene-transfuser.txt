@@ -1,0 +1,5 @@
+# Header dependency supplement for transfuser_garage_official only.
+# Other model environments already have their own pandas versions; preserve them.
+# Install with --no-deps after checking existing numpy/python-dateutil/six.
+pandas==1.5.3
+pytz==2024.2

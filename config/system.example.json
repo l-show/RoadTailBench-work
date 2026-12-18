@@ -1,0 +1,9 @@
+{
+  "conda_root": "/absolute/path/to/miniconda3",
+  "carla_root": "/absolute/path/to/carla-0.9.15",
+  "ue_editor": "/absolute/path/to/UnrealEngine_4.26/Engine/Binaries/Linux/UE4Editor",
+  "carla_project": "/absolute/path/to/CarlaUE4/CarlaUE4.uproject",
+  "boot_map": "RTB106",
+  "dependency_policy": "external_system_dependencies",
+  "note": "Copy to system.json and replace paths. Supply matching RoadTailBench maps. GPU count/model is discovered at runtime. Optional vulkan_icd can specify the host NVIDIA ICD JSON path."
+}

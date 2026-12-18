@@ -1,0 +1,20 @@
+{
+  "name": "transfuser_garage",
+  "conda_env": "transfuser_garage_official",
+  "cuda_flavor": "cu124",
+  "official_repo": "${WORKSPACE}/RoadTailBench-zoo/models/autonomousvision-carla_garage/leaderboard",
+  "entry_file": "${WORKSPACE}/RoadTailBench-zoo/models/autonomousvision-carla_garage/team_code/sensor_agent.py",
+  "agent_config": "${WORKSPACE}/RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns",
+  "constructor": "leaderboard",
+  "env": {
+    "IS_BENCH2DRIVE": "0",
+    "CHALLENGE_TRACK_CODENAME": "SENSORS",
+    "DIRECT": "1",
+    "UNCERTAINTY_WEIGHT": "1",
+    "TUNED_AIM_DISTANCE": "0",
+    "DEBUG_CHALLENGE": "0"
+  },
+  "sensor_timeout_s": 2.0,
+  "warmup_ticks": 0,
+  "route_hop_resolution_m": 1.0
+}

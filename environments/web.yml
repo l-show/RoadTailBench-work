@@ -1,0 +1,8 @@
+name: rtb_web
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - matplotlib>=3.7,<3.10

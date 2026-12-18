@@ -1,0 +1,27 @@
+RoadTailBench introduction website / RoadTailBench 介绍网站
+
+The original website code is provided under the project's Apache License 2.0.
+本网站自有代码按项目 Apache License 2.0 提供，全文见 LICENSE。
+
+All route drawings are generated from RoadTailBench scenario metadata. Charts
+are derived from the project's frozen evaluation summaries. These visualizations
+are reference geometry and archived statistics, not photographs, CARLA renders,
+recorded driving traces, or claims of endorsement by the evaluated model authors.
+轨迹图来自项目场景元数据，图表来自冻结统计；不是照片、CARLA 渲染、
+实际行驶轨迹，也不表示被测模型作者对本项目背书。
+
+No external photographs, stock illustrations, icon packs, logos, web fonts or
+third-party JavaScript libraries are included. RoadTailBench model names appear
+only to identify the evaluated models. External links lead to the publishers.
+没有包含外部照片、图库插画、图标包、商标图、网络字体或第三方 JS 库。
+模型名称仅用于指明被测模型，资产链接指向其发布方。
+
+The site does not redistribute model source, weights, CARLA/Unreal binaries,
+maps or actor meshes. Their licenses are separate from the website license.
+网站不分发模型源码、权重、CARLA/Unreal 二进制、地图或演员网格；
+这些内容的许可与网站许可分开。
+
+Data snapshot / 数据快照: 2026-12-17.
+Evaluation snapshot / 统计快照: 2026-12-15, paper_arrival_window_10m.v1.
+Source file identities and SHA-256 digests are embedded in data.js.
+源文件的相对路径与 SHA-256 位于 data.js；不包含本机绝对路径或原始日志。

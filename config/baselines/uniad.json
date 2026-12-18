@@ -1,0 +1,16 @@
+{
+  "name": "uniad",
+  "official_repo": "${WORKSPACE}/RoadTailBench-zoo/models/Bench2DriveZoo",
+  "entry_file": "${WORKSPACE}/RoadTailBench-zoo/models/Bench2DriveZoo/team_code/uniad_b2d_agent.py",
+  "agent_config": "${WORKSPACE}/RoadTailBench-zoo/models/Bench2DriveZoo/adzoo/uniad/configs/stage2_e2e/base_e2e_b2d.py+${WORKSPACE}/RoadTailBench-zoo/checkpoints/uniad_b2d/uniad_base_b2d.pth+rtb106_official",
+  "constructor": "leaderboard",
+  "conda_env": "bench_py38",
+  "env": {
+    "IS_BENCH2DRIVE": "1",
+    "HAS_DISPLAY": "0"
+  },
+  "ego_blueprint": "vehicle.lincoln.mkz_2020",
+  "sensor_timeout_s": 10.0,
+  "warmup_ticks": 0,
+  "inference_frequency_hz": 20.0
+}

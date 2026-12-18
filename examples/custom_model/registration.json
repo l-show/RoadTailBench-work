@@ -1,0 +1,12 @@
+{
+  "name": "My driving model",
+  "constructor": "rtb",
+  "conda_env": "my_driving_model",
+  "entry_file": "${WORKSPACE}/examples/custom_model/agent.py",
+  "agent_config": "${WORKSPACE}/examples/custom_model/policy.json",
+  "python_paths": ["${WORKSPACE}/examples/custom_model"],
+  "required_assets": ["${WORKSPACE}/examples/custom_model/policy.json"],
+  "ego_blueprint": "vehicle.lincoln.mkz_2020",
+  "sensor_timeout_s": 10.0,
+  "env": {}
+}

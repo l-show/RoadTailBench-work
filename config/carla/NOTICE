@@ -1,0 +1,14 @@
+CARLA configuration attribution / CARLA 配置来源
+
+DefaultEngine.ini is based on CARLA 0.9.15 project configuration:
+https://github.com/carla-simulator/carla/blob/0.9.15/Unreal/CarlaUE4/Config/DefaultEngine.ini
+Copyright (c) 2017 Computer Vision Center (CVC), Universitat Autonoma de Barcelona (UAB).
+CARLA source is MIT-licensed; the accompanying LICENSE preserves its terms.
+RoadTailBench changes include RTB map selections, project settings and isolated cache configuration.
+Engine.ini records engine/plugin search paths and runtime settings from the local CARLA/Unreal installation.
+These settings do not include or license engine code, plugin binaries, maps or rendered assets.
+
+DefaultEngine.ini 基于 CARLA 0.9.15 工程配置，随附 LICENSE 保留其 MIT 许可和版权。
+RoadTailBench 修改包含 RTB 地图选择、工程设置与隔离缓存配置。
+Engine.ini 记录本地 CARLA/Unreal 安装的引擎、插件搜索路径和运行设置；
+这些配置不包含也不重新许可引擎代码、插件二进制、地图或渲染资产。

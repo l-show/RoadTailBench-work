@@ -1,0 +1,321 @@
+{
+  "updated_date": "2026-12-17",
+  "repositories": [
+    {
+      "repository": "autonomousvision-carla_garage",
+      "upstream": "https://github.com/autonomousvision/carla_garage",
+      "source_checkout_head": "72f39a63423a5edef6904b1487e0360a64bcf445",
+      "branch": "leaderboard_2",
+      "provenance_basis": "matched_migration_source",
+      "license": "MIT"
+    },
+    {
+      "repository": "swc-17-SparseDriveV2-bench2drive",
+      "upstream": "https://github.com/swc-17/SparseDriveV2",
+      "source_checkout_head": "e42ea59dd4946238dc65097495a9aa0708121fae",
+      "branch": "bench2drive",
+      "provenance_basis": "matched_migration_source",
+      "license": "MIT"
+    },
+    {
+      "repository": "opendilab-LMDrive",
+      "upstream": "https://github.com/opendilab/LMDrive",
+      "source_checkout_head": "308d8da0b4ff3463b1649fe483a9b2c56b108189",
+      "branch": "main",
+      "provenance_basis": "matched_migration_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "OpenDriveLab-UniAD-v2",
+      "upstream": "https://github.com/OpenDriveLab/UniAD",
+      "source_checkout_head": "609ee083ea51c3521c323f1279dfc4cee0e60467",
+      "branch": "v2.0",
+      "provenance_basis": "matched_migration_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "repository": "Bench2DriveZoo",
+      "upstream": "https://github.com/Thinklab-SJTU/Bench2DriveZoo",
+      "source_checkout_head": "98c593f47cf45482fdcfb2e7df6af1ecb0f9e555",
+      "branch": "uniad/vad",
+      "provenance_basis": "related_source_checkout_not_exact_runtime_snapshot",
+      "license": "CC-BY-NC-ND-4.0"
+    }
+  ],
+  "models": [
+    {
+      "model": "transfuser_garage",
+      "repository": "autonomousvision-carla_garage",
+      "weight_sources": [
+        "https://s3.eu-central-1.amazonaws.com/avg-projects-2/garage_2/models/pretrained_models.zip"
+      ],
+      "local_weights": "checkpoints/transfuser_garage/all_towns",
+      "weight_license": "CC-BY-4.0 according to upstream README",
+      "evidence": "models/autonomousvision-carla_garage/README.md",
+      "domain": "CARLA Garage / PDM-Lite; do not describe all weights as Bench2Drive-trained"
+    },
+    {
+      "model": "sparsedrive_v2",
+      "repository": "swc-17-SparseDriveV2-bench2drive",
+      "weight_sources": [
+        "https://huggingface.co/wenchaosun/SparseDriveV2"
+      ],
+      "local_weights": "checkpoints/sparsedrive_v2/sparsedrive_small_b2d_stage2.pth",
+      "weight_license": "Model repository is MIT; confirm the checkpoint repository terms separately",
+      "evidence": "models/swc-17-SparseDriveV2-bench2drive/docs/quick_start.md",
+      "domain": "SparseDriveV2 bench2drive branch"
+    },
+    {
+      "model": "lmdrive",
+      "repository": "opendilab-LMDrive",
+      "weight_sources": [
+        "https://huggingface.co/liuhaotian/llava-v1.5-7b",
+        "https://huggingface.co/OpenDILabCommunity/LMDrive-vision-encoder-r50-v1.0",
+        "https://huggingface.co/OpenDILabCommunity/LMDrive-llava-v1.5-7b-v1.0"
+      ],
+      "local_weights": "checkpoints/lmdrive",
+      "weight_license": "LMDrive code Apache-2.0; LLaVA/base language model and checkpoint terms apply separately",
+      "evidence": "models/opendilab-LMDrive/README.md",
+      "domain": "CARLA language-guided driving; local CARLA 0.9.15 bridge differs from original release settings"
+    },
+    {
+      "model": "uniad",
+      "repository": "Bench2DriveZoo",
+      "weight_sources": [
+        "https://huggingface.co/rethinklab/Bench2DriveZoo/blob/main/uniad_base_b2d.pth"
+      ],
+      "local_weights": "checkpoints/uniad_b2d/uniad_base_b2d.pth",
+      "weight_license": "Publisher Hugging Face model card declares Apache-2.0; source code separately carries CC-BY-NC-ND-4.0",
+      "evidence": "https://github.com/Thinklab-SJTU/Bench2DriveZoo",
+      "domain": "Bench2Drive/CARLA adaptation; local runtime snapshot includes compatibility changes"
+    },
+    {
+      "model": "vad_b2d",
+      "repository": "Bench2DriveZoo",
+      "weight_sources": [
+        "https://huggingface.co/rethinklab/Bench2DriveZoo/blob/main/vad_b2d_base.pth"
+      ],
+      "local_weights": "checkpoints/vad_b2d/vad_b2d_base.pth",
+      "weight_license": "Publisher Hugging Face model card declares Apache-2.0; source code separately carries CC-BY-NC-ND-4.0",
+      "evidence": "https://github.com/Thinklab-SJTU/Bench2DriveZoo",
+      "domain": "Bench2Drive/CARLA adaptation; not original VAD v1/v2 weights"
+    },
+    {
+      "model": "original_uniad",
+      "repository": "OpenDriveLab-UniAD-v2",
+      "weight_sources": [
+        "https://huggingface.co/OpenDriveLab/UniAD2.0_R101_nuScenes/blob/main/ckpts/uniad_base_e2e.pth"
+      ],
+      "local_weights": "checkpoints/original_uniad/uniad_base_e2e.pth",
+      "weight_license": "UniAD code Apache-2.0; verify checkpoint/dataset terms separately",
+      "evidence": "models/OpenDriveLab-UniAD-v2/docs/INSTALL.md",
+      "domain": "nuScenes; local idealized localization, calibrated cameras, external trajectory controller, collision optimization disabled; not official CARLA closed-loop"
+    }
+  ],
+  "assets": [
+    {
+      "path": "RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns/args.txt",
+      "bytes": 2183,
+      "sha256": "56a1a35c0fd6c1af940e0c21dba5e837dc3878fbe178e6c03cbd68e8b77c8611",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns/config.json",
+      "bytes": 23032,
+      "sha256": "895e3e9704ceda443169ca32aaef2712b1becf2d42473d7273071ec6ceda113e",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns/events.out.tfevents.1732457536.galvani-cn218.603930.0",
+      "bytes": 25135,
+      "sha256": "b043b1029cb6bbd2eb20ff52906e6f878c5bdc0b8f49e76ebb9c9fe9ee8e538d",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns/model_0030_0.pth",
+      "bytes": 483676856,
+      "sha256": "d6fbdc28f7398354beadc7cf6765d866457c957f7b470c88ba206e73311a3b44",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns/model_0030_1.pth",
+      "bytes": 483676856,
+      "sha256": "0ff5062a234f5919385957c4b46df8a10adcf09a88a427198e0e2e655b5935cb",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/transfuser_garage/all_towns/model_0030_2.pth",
+      "bytes": 483676856,
+      "sha256": "09e04af4bc06c8b96979309a22e96263079fb5782c18897eff293fedb647bcac",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/sparsedrive_small_b2d_stage2.pth",
+      "bytes": 887103732,
+      "sha256": "f15c889b759734894e6ac906403df55a9973d7e60e3101da3ac71e9091f7b130",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/vad_b2d/vad_b2d_base.pth",
+      "bytes": 699792372,
+      "sha256": "0f2d48b5c6cdb06d0dffb21612791fe740f3f5c7273b3b5e78e1f19e4a527eab",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/uniad_b2d/uniad_base_b2d.pth",
+      "bytes": 996840308,
+      "sha256": "8c6fb898033ef62e0f20a45ff68d554c131c0b58ca405d57bb5bfa4af1f8dcb0",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/original_uniad/uniad_base_e2e.pth",
+      "bytes": 996773953,
+      "sha256": "4dcdc34c09f964e377f608dbb764f003844a9ccc62b4a0469f94375302ed76d0",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/.gitattributes",
+      "bytes": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/README.md",
+      "bytes": 1397,
+      "sha256": "a3101de0395b4517cee96f040d4feae45a99bde2fcfb2af54060bf54f3353b47",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/config.json",
+      "bytes": 1161,
+      "sha256": "f112de882e31171a105f0d3f69d9e6e8700a40149f0944f4b507d3a41789e492",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/generation_config.json",
+      "bytes": 124,
+      "sha256": "e453057ea6a89d902d7326b3addbe312a7a6c8faabf777a521c9f2d563f79b8d",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/mm_projector.bin",
+      "bytes": 41961085,
+      "sha256": "be33a3b477e091832a3c8a9fabf5769c43b4cb2c161fc8c464b7bb214f16143a",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/pytorch_model-00001-of-00002.bin",
+      "bytes": 9976634558,
+      "sha256": "492fdfa63cf314097d99da81a3586d54a97adc1471a0ae0535f5caa269b86314",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/pytorch_model-00002-of-00002.bin",
+      "bytes": 3542276251,
+      "sha256": "c0eb94eb3fa578a4c63567f2eca6b0acf6a44a891c257aca0df88ffa891de72e",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/pytorch_model.bin.index.json",
+      "bytes": 27068,
+      "sha256": "487578d3f7ec21c057596d0f9dc71084acc349eb8f13bd8b5af86c26460f2d31",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/special_tokens_map.json",
+      "bytes": 438,
+      "sha256": "719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/tokenizer.model",
+      "bytes": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/llava-v1.5-7b/tokenizer_config.json",
+      "bytes": 749,
+      "sha256": "cf01145c6de57f061991ff871e85d0402c38481f968daea8874c431cd0c7740f",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/LMDrive-vision-encoder-r50-v1.0/vision-encoder-r50.pth.tar",
+      "bytes": 376584921,
+      "sha256": "718c7f1acae1607dc35355b1782685e29c98d65233de83fa8a6309ed6df6076a",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/lmdrive/LMDrive-llava-v1.5-7b-v1.0/llava-v1.5-checkpoint.pth",
+      "bytes": 946473021,
+      "sha256": "1d3c934a4cc44a35ee92ab8b26b3578d151e39a3f21804f41b12ff31cbff0091",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/kmeans_det_900.npy",
+      "bytes": 79328,
+      "sha256": "7fb58fcc09a8f18eb7bfe4a1db1d6625b7666e70af3ddc6f3d4a265890eea693",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/kmeans_map_100.npy",
+      "bytes": 32128,
+      "sha256": "b1f05c3db01c100a3ec103b3adf58e29143f1fbd66f728da9ab34c4b6c862335",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/kmeans_motion_6.npy",
+      "bytes": 11648,
+      "sha256": "e23decadfd7584ac91a70a7c5e1222be8f066ecbbe40fbd0d54afc85eb76bef9",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/path_1m_pts_15_1024_b2d_new_ego.npy",
+      "bytes": 245888,
+      "sha256": "521f0b537a0eeed2a80d9e4f441cb6ef3c1c606c027b9f7b511b2584c0aa54aa",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/trajectory_1024_256_b2d.npz",
+      "bytes": 37749272,
+      "sha256": "5bc170d6ec03627ae568161d4b071ecc1bac593cb2e25304060580dcfff7f321",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    },
+    {
+      "path": "RoadTailBench-zoo/checkpoints/sparsedrive_v2/vel_seq_K256_t30.npy",
+      "bytes": 6272,
+      "sha256": "d1b8b38ff382f24e72f8036dc74a4dbdaef5f73844d8a87cc7d24fe861a5cf84",
+      "verification_date": "2026-11-11",
+      "verification": "Historical migration source/target hash; not rehashed in this update"
+    }
+  ],
+  "source_link_validation": "URLs documented in local upstream README/INSTALL or related checkout; network availability not asserted"
+}

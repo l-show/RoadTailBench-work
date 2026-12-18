@@ -1,0 +1,16 @@
+{
+  "name": "sparsedrive_v2",
+  "conda_env": "sparsedrive_v2_official",
+  "cuda_flavor": "cu118",
+  "official_repo": "${WORKSPACE}/RoadTailBench-zoo/models/swc-17-SparseDriveV2-bench2drive/leaderboard",
+  "entry_file": "${WORKSPACE}/RoadTailBench-zoo/runtime/sparsedrive_b2d_agent_hqj6sfbb.py",
+  "agent_config": "${WORKSPACE}/RoadTailBench-zoo/models/swc-17-SparseDriveV2-bench2drive/projects/configs/sparsedrive_stage2_tiaoshi.py+${WORKSPACE}/RoadTailBench-zoo/checkpoints/sparsedrive_v2/sparsedrive_small_b2d_stage2.pth+roadtailbench_sparsedrive_v2+0",
+  "constructor": "leaderboard",
+  "env": {
+    "IS_BENCH2DRIVE": "1"
+  },
+  "sensor_timeout_s": 2.0,
+  "inference_frequency_hz": 10.0,
+  "warmup_ticks": 0,
+  "route_hop_resolution_m": 1.0
+}
