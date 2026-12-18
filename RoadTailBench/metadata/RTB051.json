@@ -1,0 +1,196 @@
+{
+  "schema_version": "roadtailbench.code_scene_metadata.v5",
+  "scenario_id": "RTB051",
+  "scenario_index": 36,
+  "town": "RTB051",
+  "estimated_vehicles": 3,
+  "estimated_pedestrians": 0,
+  "ego": {
+    "role_name": "ego",
+    "role_names": [
+      "ego",
+      "hero"
+    ],
+    "type_id": "vehicle.audi.tt",
+    "color": null,
+    "start_match_radius_m": 8.0
+  },
+  "ego_model": "vehicle.audi.tt",
+  "ego_color": null,
+  "ego_role_name": "ego",
+  "ego_role_names": [
+    "ego",
+    "hero"
+  ],
+  "ego_type_id": "vehicle.audi.tt",
+  "ego_blueprint": "vehicle.audi.tt",
+  "ego_start_match_radius_m": 8.0,
+  "ego_start": {
+    "location": {
+      "x": 43.671,
+      "y": 128.383
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": 168.989,
+      "roll": 0.0
+    }
+  },
+  "ego_end": {
+    "location": {
+      "x": 1.996,
+      "y": -79.796
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": -89.678,
+      "roll": 0.0
+    }
+  },
+  "reference_trajectory_source": "scenarios/场景元文件Ultra.xlsx:场景元信息!J38",
+  "reference_trajectory_format": "x_y_yaw",
+  "reference_trajectory": [
+    [43.671, 128.383, 168.989], [43.1, 128.494, 168.989], [40.565, 128.957, 170.91], [38.052, 129.33, 171.98],
+    [35.493, 129.683, 172.403], [32.927, 129.981, 173.745], [30.4, 130.256, 173.885], [27.913, 130.511, 174.308],
+    [25.342, 130.765, 174.66], [22.766, 130.946, 177.369], [20.226, 131.007, -179.848], [17.647, 130.881, -174.118],
+    [15.179, 130.497, -167.153], [12.707, 129.76, -158.909], [10.4, 128.609, -148.307], [8.371, 127.087, -137.773],
+    [6.554, 125.313, -133.328], [5.0, 123.257, -121.557], [3.796, 121.021, -115.354], [2.889, 118.694, -107.334],
+    [2.264, 116.191, -100.303], [1.912, 113.633, -94.905], [1.76, 111.096, -92.919], [1.672, 108.514, -90.838],
+    [1.69, 105.973, -88.913], [1.738, 103.431, -88.913], [1.787, 100.89, -88.913], [1.836, 98.307, -88.913],
+    [1.885, 95.724, -88.913], [1.929, 93.182, -89.196], [1.965, 90.641, -89.196], [2.0, 88.13, -89.196],
+    [2.01, 87.38, -89.196], [2.005, 85.838, -90.477], [1.962, 83.297, -91.537], [1.869, 80.717, -92.178],
+    [1.785, 78.177, -91.114], [1.752, 75.595, -90.689], [1.721, 73.054, -90.689], [1.69, 70.471, -90.689],
+    [1.659, 67.888, -90.689], [1.607, 63.369, -90.334], [1.708, 58.203, -89.378], [1.695, 53.037, -90.594],
+    [1.646, 48.037, -90.312], [1.619, 43.037, -90.312], [1.604, 38.037, -90.102], [1.598, 33.037, -89.819],
+    [1.633, 27.954, -89.321], [1.702, 22.788, -89.038], [1.787, 17.622, -89.108], [1.852, 12.539, -89.533],
+    [1.868, 7.372, -89.886], [1.871, 2.281, -90.166], [1.856, -2.886, -90.166], [1.842, -7.969, -90.166],
+    [1.821, -13.136, -90.378], [1.787, -18.303, -90.378], [1.753, -23.388, -90.378], [1.732, -28.555, -89.958],
+    [1.758, -33.722, -89.609], [1.802, -38.805, -89.468], [1.85, -43.971, -89.468], [1.895, -49.138, -89.678],
+    [1.906, -54.221, -89.961], [1.91, -59.388, -89.961], [1.913, -64.555, -89.961], [1.927, -69.64, -89.608],
+    [1.961, -74.63, -89.608], [1.996, -79.796, -89.678]
+  ],
+  "reference_trajectory_points": 70,
+  "trajectory_length_m": 245.15,
+  "trajectory_adherence_mode": "spatial",
+  "scene_type": "郊区场景",
+  "speed_limit_kmh": 60.0,
+  "road_speed_limit_kmh": 60.0,
+  "reference_speed_kmh": 0.0,
+  "hazard_location": [
+    3.688,
+    76.809
+  ],
+  "risk_radius_m": 5.0,
+  "suggested_triggered_speed_kmh": 0.0,
+  "hazard_labels": [
+    "标志标线",
+    "道路交叉",
+    "视距不良"
+  ],
+  "ego_actions": [
+    "Yielding",
+    "Braking"
+  ],
+  "weather_parameters": {
+    "cloudiness": 0.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": -1.0,
+    "sun_altitude_angle": 45.0,
+    "fog_density": 2.0,
+    "fog_distance": 0.75,
+    "fog_falloff": 0.1,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "weather_summary": {
+    "cloudiness": 0.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": -1.0,
+    "sun_altitude_angle": 45.0,
+    "fog_density": 2.0,
+    "fog_distance": 0.75,
+    "fog_falloff": 0.1,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "capability_vector": {
+    "ego_action": {
+      "names": [
+        "Overtaking",
+        "Following",
+        "Yielding",
+        "Merging",
+        "Crossing",
+        "Braking",
+        "Keeping"
+      ],
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "hazard_type": {
+      "names": [
+        "traffic_signs_markings",
+        "separation_protection",
+        "speed_control_facilities",
+        "lighting_facilities",
+        "road_intersection",
+        "road_surface_condition",
+        "road_alignment",
+        "limited_sight_distance",
+        "clearance_intrusion",
+        "adverse_weather"
+      ],
+      "values": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "hazards": [
+    {
+      "id": "rtb051_hazard_01",
+      "type": "traffic_signs_markings",
+      "types": [
+        "traffic_signs_markings",
+        "road_intersection",
+        "limited_sight_distance"
+      ],
+      "labels": [
+        "标志标线",
+        "道路交叉",
+        "视距不良"
+      ],
+      "center": [
+        3.688,
+        76.809
+      ],
+      "radius_m": 5.0,
+      "reference_speed_kmh": 0.0
+    }
+  ]
+}

@@ -12,11 +12,11 @@
 |---|---|
 | 交互式介绍、场景目录与冻结结果表 | 可直接访问网站，也可本地打开 [`RoadTailBench_Intro/`](RoadTailBench_Intro/) |
 | 网页与运行框架源码、配置模板、环境参考、通用模型接口 | 已提供，位置见下表 |
-| `RoadTailBench/` 内的核心场景、元数据和规范指标 | 仅保留目录结构，本次未提供核心文件 |
+| `RoadTailBench/` 内的核心场景、元数据和规范指标 | 已提供场景脚本、参考轨迹、元数据、规范指标与配套工具 |
 | 六模型源码副本、专用适配器、权重和依赖覆盖包 | 不分发；[`RoadTailBench-zoo/`](RoadTailBench-zoo/) 仅提供路径占位与获取说明 |
 | RTB 地图和 RoadRunner 场景文件 | 单独提供，获取地址尚未公布 |
 
-**当前为部分源码发布。** 静态介绍网站可以独立使用。评测网页服务与完整仿真需要补齐 `RoadTailBench/` 核心文件、RTB 地图、CARLA 及至少一个已配置模型。网页服务会导入核心目录中的指标模块，不能仅凭当前仓库直接启动。下文运行步骤以**这些资源已经具备**为前提。
+评测核心与网页控制台已提供。运行仿真还需要 CARLA、RTB 地图和至少一个已配置的驾驶模型；地图与六模型运行组件单独获取。介绍网站可以独立使用，无需模拟器。
 
 [安装与环境](docs/INSTALLATION.md) · [网页使用](docs/USAGE.md) · [模型接入](docs/MODEL_ADAPTERS.md) · [模型与权重](docs/MODELS_AND_WEIGHTS.md) · [指标](docs/METRICS.md) · [许可](docs/LICENSES.md)
 
@@ -27,13 +27,13 @@
 | [`RoadTailBench_Intro/`](RoadTailBench_Intro/) | 支持 EN／ZH 切换的项目介绍网站，不需要模拟器 |
 | [`rtb_web/`](rtb_web/) | 本地评测网页、持久化任务队列和结果界面 |
 | [`rtb_native/`](rtb_native/) | 模拟器执行、传感器与通用模型接口 |
-| [`RoadTailBench/`](RoadTailBench/) | 核心场景、参考轨迹、元数据和评分的预留目录 |
+| [`RoadTailBench/`](RoadTailBench/) | 核心场景、参考轨迹、元数据、评分及配套工具 |
 | [`RoadTailBench-zoo/`](RoadTailBench-zoo/) | 外部模型、适配器、依赖与权重的预留位置 |
 | [`config/`](config/) | 本机配置示例、模型注册、来源与下载清单 |
 | [`environments/`](environments/) | Web 环境和各模型独立环境的版本参考 |
 | [`examples/custom_model/`](examples/custom_model/) | 模型适配器、策略配置及注册示例 |
 | [`tools/`](tools/) | 网页启动、环境检查与结果工具 |
-| [`tests/`](tests/) | 框架自动化回归检查，不是临时评测结果；其中多项需要核心目录 |
+| [`tests/`](tests/) | 框架与网页控制台的自动化回归检查 |
 | [`docs/`](docs/) | 双语安装、使用、模型接口、指标与许可说明 |
 | [`reports/`](reports/) | 实验统计说明；不分发原始实验归档 |
 | [`rtb.py`](rtb.py)、[`rtb_batch.py`](rtb_batch.py)、[`rtb_resources.py`](rtb_resources.py) | 可选命令行入口、批次执行与资源协调 |
@@ -52,7 +52,7 @@ python3 -m http.server 18765 --bind 127.0.0.1 --directory RoadTailBench_Intro
 
 ## 配置网页评测
 
-**前提：补齐本次未提供的 `RoadTailBench/` 核心文件与 RTB 地图资源。** 推荐 Linux x86-64、兼容的 NVIDIA 驱动、CARLA 0.9.15 和对应 UE 4.26 工程。每个被测模型使用自己的独立环境。
+**运行评测前需要取得 RTB 地图并配置模型。** 推荐 Linux x86-64、兼容的 NVIDIA 驱动、CARLA 0.9.15 和对应 UE 4.26 工程。每个被测模型使用自己的独立环境。
 
 ```bash
 git clone https://github.com/l-show/RoadTailBench-work.git
@@ -64,7 +64,7 @@ cp -n config/system.example.json config/system.json
 
 编辑 `config/system.json`，填写实际 `conda_root`、`carla_root`、`ue_editor`、`carla_project` 和 `boot_map` 路径。模型解释器从 `conda_root/envs/<conda_env>/` 查找，Web 环境不包含驾驶模型。
 
-在核心、地图和至少一个模型适配器准备好后：
+在地图和至少一个模型适配器配置好后：
 
 ```bash
 python -B rtb.py check --model my_model
@@ -77,7 +77,7 @@ python -B tools/rtb_web.py --port 8767
 
 ## 接入自己的模型
 
-自定义接入使用公开接口，不需要六模型专用适配器；仍然需要评测核心和模拟器资源。
+自定义接入使用公开接口，不需要六模型专用适配器；使用仓库内的评测核心，另需配置模拟器与 RTB 地图。
 
 1. 准备模型独立环境、依赖和权重。Python、Torch、CUDA 与自定义算子版本按模型作者要求配置。
 2. 基于 [`ModelAgent`](rtb_native/model_api.py) 实现 [`examples/custom_model/agent.py`](examples/custom_model/agent.py)。示例只是接口骨架，不是可直接驾驶的策略。
@@ -113,3 +113,11 @@ cp -n examples/custom_model/registration.json config/models/my_model.json
 RTB 场景需要对应自定义地图，不能用默认 CARLA Town 地图代替。RoadRunner 场景文件和 CARLA 地图资产单独提供，获取地址待公布；素材原有许可仍然适用。
 
 项目自有内容采用 [Apache-2.0](LICENSE)，归属与适用范围见 [NOTICE](NOTICE)。第三方模型、依赖、权重和资产保留各自许可，根目录协议不对它们重新授权。详见[组件许可说明](docs/LICENSES.md)。
+
+## 评测输出
+
+[`RoadTailBench/outputs/`](RoadTailBench/outputs/) 保存正式评测记录；[`RoadTailBench/debug_outputs/`](RoadTailBench/debug_outputs/) 保存试运行与诊断记录。仓库中的两个目录仅包含使用说明，运行时在本地生成结果文件。已有批量实验归档、图片、视频和逐帧日志不随源码分发；介绍网站保留已公布的汇总结果快照。
+
+## 更新记录
+
+**2026-12-18** — 发布评测主体，包含 100 个基础场景、8 个消融变体、元数据、评分实现及配套工具。补充两个结果目录的使用说明、网页运行步骤和自定义模型接入文档，上线双语介绍网站。模型实现、专用适配器、权重和地图资产仍单独获取。

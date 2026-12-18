@@ -1,8 +1,8 @@
 # 接入其他模型 / Integrating other models
 
-> 当前公开版本的 `RoadTailBench/` 仅保留目录结构，核心指标、场景和地图尚未提供。下述评测操作以补齐这些资源为前提；当前可独立使用的是[介绍网站](https://l-show.github.io/RoadTailBench-work/RoadTailBench_Intro/)。
+> 评测核心已包含在仓库中。运行仿真还需配置 CARLA、RTB 地图和模型环境；六模型专用适配器与权重不随源码提供。
 >
-> The public `RoadTailBench/` directory currently contains placeholders only; core metrics, scenes and maps are not supplied. Evaluation instructions below require those resources. The [introduction website](https://l-show.github.io/RoadTailBench-work/RoadTailBench_Intro/?lang=en) works independently.
+> The repository includes the evaluation core. Simulation requires CARLA, RTB maps and a configured model environment; the six-model adapters and weights are obtained separately.
 
 自定义模型使用独立 Conda 环境和 Python 入口，可加入同一个 Web 队列。接口示例位于 `examples/custom_model/`；它是需要实现模型加载与推理的骨架，不是可报告成绩的驾驶模型。现有六模型仍使用各自专用桥接。
 

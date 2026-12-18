@@ -1,0 +1,179 @@
+{
+  "schema_version": "roadtailbench.code_scene_metadata.v5",
+  "scenario_id": "RTB102",
+  "scenario_index": 77,
+  "town": "RTB102",
+  "estimated_vehicles": 4,
+  "estimated_pedestrians": 0,
+  "ego": {
+    "role_name": "ego",
+    "role_names": [
+      "ego",
+      "hero"
+    ],
+    "type_id": "vehicle.tesla.model3",
+    "color": "0,80,255",
+    "start_match_radius_m": 8.0
+  },
+  "ego_model": "vehicle.tesla.model3",
+  "ego_color": "0,80,255",
+  "ego_role_name": "ego",
+  "ego_role_names": [
+    "ego",
+    "hero"
+  ],
+  "ego_type_id": "vehicle.tesla.model3",
+  "ego_blueprint": "vehicle.tesla.model3",
+  "ego_start_match_radius_m": 8.0,
+  "ego_start": {
+    "location": {
+      "x": 5.105,
+      "y": 88.198
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": -94.246,
+      "roll": 0.0
+    }
+  },
+  "ego_end": {
+    "location": {
+      "x": 9.046,
+      "y": -130.472
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": -90.642,
+      "roll": 0.0
+    }
+  },
+  "reference_trajectory_source": "scenarios/RTB102.py:EGO_RAW_TRAJ[x,y,yaw=columns1,2,5]; author approved 2026-11-16",
+  "reference_trajectory_format": "x_y_yaw",
+  "reference_trajectory": [
+    [5.105, 88.198, -94.246], [5.105, 88.198, -95.156], [5.105, 88.198, -94.736], [3.827, 70.758, -90.816],
+    [4.011, 35.485, -88.575], [4.56, 8.375, -87.664], [5.053, -5.616, -86.474], [6.93, -20.645, -79.143],
+    [7.254, -33.679, -93.233], [7.42, -53.209, -88.403], [8.224, -83.234, -89.243], [8.631, -102.476, -88.963],
+    [9.046, -130.472, -90.642]
+  ],
+  "reference_trajectory_points": 13,
+  "trajectory_length_m": 218.871,
+  "trajectory_adherence_mode": "spatial",
+  "scene_type": "城市场景",
+  "speed_limit_kmh": 50.0,
+  "road_speed_limit_kmh": 50.0,
+  "reference_speed_kmh": 30.0,
+  "hazard_location": [
+    11.804,
+    -77.41
+  ],
+  "risk_radius_m": 20.0,
+  "suggested_triggered_speed_kmh": 30.0,
+  "hazard_labels": [
+    "照明设施",
+    "道路交叉"
+  ],
+  "ego_actions": [
+    "Following",
+    "Yielding"
+  ],
+  "weather_parameters": {
+    "cloudiness": 45.0,
+    "precipitation": 5.0,
+    "precipitation_deposits": 25.0,
+    "wind_intensity": 20.0,
+    "sun_azimuth_angle": 90.0,
+    "sun_altitude_angle": 0.001,
+    "fog_density": 1.0,
+    "fog_distance": 1.0,
+    "fog_falloff": 0.1,
+    "wetness": 75.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "weather_summary": {
+    "cloudiness": 45.0,
+    "precipitation": 5.0,
+    "precipitation_deposits": 25.0,
+    "wind_intensity": 20.0,
+    "sun_azimuth_angle": 90.0,
+    "sun_altitude_angle": 0.001,
+    "fog_density": 1.0,
+    "fog_distance": 1.0,
+    "fog_falloff": 0.1,
+    "wetness": 75.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "capability_vector": {
+    "ego_action": {
+      "names": [
+        "Overtaking",
+        "Following",
+        "Yielding",
+        "Merging",
+        "Crossing",
+        "Braking",
+        "Keeping"
+      ],
+      "values": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "hazard_type": {
+      "names": [
+        "traffic_signs_markings",
+        "separation_protection",
+        "speed_control_facilities",
+        "lighting_facilities",
+        "road_intersection",
+        "road_surface_condition",
+        "road_alignment",
+        "limited_sight_distance",
+        "clearance_intrusion",
+        "adverse_weather"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "hazards": [
+    {
+      "id": "rtb102_hazard_01",
+      "type": "lighting_facilities",
+      "types": [
+        "lighting_facilities",
+        "road_intersection"
+      ],
+      "labels": [
+        "照明设施",
+        "道路交叉"
+      ],
+      "center": [
+        11.804,
+        -77.41
+      ],
+      "radius_m": 20.0,
+      "reference_speed_kmh": 30.0
+    }
+  ]
+}

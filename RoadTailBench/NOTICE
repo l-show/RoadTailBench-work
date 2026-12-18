@@ -1,0 +1,5 @@
+RoadTailBench project-owned code is licensed under Apache-2.0.
+Third-party model source, modified model adapters, libraries, weights and simulator/map assets retain their respective terms. This notice does not relicense them.
+See ../docs/LICENSES.md and ../docs/MODELS_AND_WEIGHTS.md at the workspace root for component boundaries, required notices and download instructions.
+
+RoadTailBench 自有代码采用 Apache-2.0。第三方模型源码、模型适配、依赖、权重及模拟器/地图资产保留各自许可，本声明不重新授予它们的许可。组件说明与权重获取方式见上列项目文档。

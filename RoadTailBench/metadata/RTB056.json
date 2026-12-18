@@ -1,0 +1,198 @@
+{
+  "schema_version": "roadtailbench.code_scene_metadata.v5",
+  "scenario_id": "RTB056",
+  "scenario_index": 41,
+  "town": "RTB056",
+  "estimated_vehicles": 4,
+  "estimated_pedestrians": 0,
+  "ego": {
+    "role_name": "ego",
+    "role_names": [
+      "ego",
+      "hero"
+    ],
+    "type_id": "vehicle.lincoln.mkz_2020",
+    "color": "192,192,192",
+    "start_match_radius_m": 8.0
+  },
+  "ego_model": "vehicle.lincoln.mkz_2020",
+  "ego_color": "192,192,192",
+  "ego_role_name": "ego",
+  "ego_role_names": [
+    "ego",
+    "hero"
+  ],
+  "ego_type_id": "vehicle.lincoln.mkz_2020",
+  "ego_blueprint": "vehicle.lincoln.mkz_2020",
+  "ego_start_match_radius_m": 8.0,
+  "ego_start": {
+    "location": {
+      "x": 135.144,
+      "y": -14.556
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": 150.211,
+      "roll": 0.0
+    }
+  },
+  "ego_end": {
+    "location": {
+      "x": -61.238,
+      "y": -2.312
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": 177.152,
+      "roll": 0.0
+    }
+  },
+  "reference_trajectory_source": "scenarios/场景元文件最终版.xlsx:Trajectory",
+  "reference_trajectory_format": "x_y_yaw",
+  "reference_trajectory": [
+    [135.144, -14.556, 150.211], [135.144, -14.556, 150.211], [135.144, -14.556, 150.211], [135.144, -14.556, 150.211],
+    [135.093, -14.527, 150.211], [134.66, -14.279, 150.211], [134.227, -14.031, 150.211], [133.786, -13.779, 150.211],
+    [133.345, -13.526, 150.211], [131.546, -12.496, 150.211], [129.363, -11.28, 151.026], [127.121, -10.084, 152.422],
+    [124.886, -8.963, 153.934], [122.616, -7.917, 156.96], [120.252, -6.97, 158.482], [119.676, -6.99, 160.349],
+    [119.676, -6.99, 160.349], [119.676, -6.99, 160.349], [119.51, -6.933, 161.144], [119.029, -6.769, 161.144],
+    [118.548, -6.604, 161.144], [117.669, -6.304, 161.144], [115.224, -5.472, 161.571], [112.804, -4.698, 163.185],
+    [110.353, -4.029, 166.584], [107.905, -3.521, 170.069], [105.39, -3.154, 172.301], [102.913, -2.819, 172.301],
+    [100.424, -2.502, 174.191], [97.849, -2.297, 176.288], [95.313, -2.132, 176.288], [92.816, -2.025, 178.374],
+    [90.275, -1.975, 178.91], [87.775, -1.942, 179.673], [85.233, -1.929, 179.891], [82.691, -1.932, -179.721],
+    [80.149, -1.945, -179.721], [77.608, -1.957, -179.721], [75.108, -1.939, 179.473], [72.566, -1.916, 179.473],
+    [70.025, -1.916, -179.689], [67.484, -1.93, -179.689], [64.192, -1.948, -179.689], [60.442, -1.968, -179.689],
+    [56.692, -1.997, -179.362], [52.88, -2.063, -178.488], [49.132, -2.144, -179.235], [45.32, -2.182, -179.703],
+    [41.57, -2.172, 179.751], [37.82, -2.131, 179.095], [34.009, -2.052, 178.768], [30.2, -1.925, 177.98],
+    [26.39, -1.791, 177.98], [22.643, -1.654, 177.652], [18.897, -1.49, 177.324], [15.154, -1.315, 177.543],
+    [11.281, -1.18, 178.759], [7.532, -1.175, -179.69], [3.721, -1.268, -177.486], [-0.026, -1.432, -177.486],
+    [-3.897, -1.603, -177.156], [-7.641, -1.815, -177.137], [-11.451, -1.954, -178.292], [-15.203, -2.013, -179.517],
+    [-18.955, -2.038, -179.847], [-22.767, -2.057, -179.328], [-26.579, -2.102, -179.328], [-30.328, -2.193, -178.075],
+    [-34.135, -2.387, -176.544], [-37.878, -2.606, -176.875], [-41.685, -2.788, -178.603], [-45.434, -2.792, 179.126],
+    [-49.182, -2.685, 178.112], [-52.93, -2.562, 178.112], [-56.741, -2.463, 178.73], [-60.614, -2.343, 177.217],
+    [-61.238, -2.312, 177.152], [-61.238, -2.312, 177.152], [-61.238, -2.312, 177.152]
+  ],
+  "reference_trajectory_points": 79,
+  "trajectory_length_m": 198.885,
+  "trajectory_adherence_mode": "spatial",
+  "scene_type": "城市场景",
+  "speed_limit_kmh": 60.0,
+  "road_speed_limit_kmh": 60.0,
+  "reference_speed_kmh": 30.0,
+  "hazard_location": [
+    24.076,
+    3.888
+  ],
+  "risk_radius_m": 15.0,
+  "suggested_triggered_speed_kmh": 30.0,
+  "hazard_labels": [
+    "标志标线",
+    "道路交叉",
+    "恶劣天气"
+  ],
+  "ego_actions": [
+    "Yielding",
+    "Keeping"
+  ],
+  "weather_parameters": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": -1.0,
+    "sun_altitude_angle": 15.0,
+    "fog_density": 2.0,
+    "fog_distance": 0.75,
+    "fog_falloff": 0.1,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "weather_summary": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": -1.0,
+    "sun_altitude_angle": 15.0,
+    "fog_density": 2.0,
+    "fog_distance": 0.75,
+    "fog_falloff": 0.1,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "capability_vector": {
+    "ego_action": {
+      "names": [
+        "Overtaking",
+        "Following",
+        "Yielding",
+        "Merging",
+        "Crossing",
+        "Braking",
+        "Keeping"
+      ],
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "hazard_type": {
+      "names": [
+        "traffic_signs_markings",
+        "separation_protection",
+        "speed_control_facilities",
+        "lighting_facilities",
+        "road_intersection",
+        "road_surface_condition",
+        "road_alignment",
+        "limited_sight_distance",
+        "clearance_intrusion",
+        "adverse_weather"
+      ],
+      "values": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "hazards": [
+    {
+      "id": "rtb056_hazard_01",
+      "type": "traffic_signs_markings",
+      "types": [
+        "traffic_signs_markings",
+        "road_intersection",
+        "adverse_weather"
+      ],
+      "labels": [
+        "标志标线",
+        "道路交叉",
+        "恶劣天气"
+      ],
+      "center": [
+        24.076,
+        3.888
+      ],
+      "radius_m": 15.0,
+      "reference_speed_kmh": 30.0
+    }
+  ]
+}
